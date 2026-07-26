@@ -1,0 +1,47 @@
+{
+  "name": "SmartPDFReader",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "bundle:android": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res",
+    "build:apk": "cd android && ./gradlew assembleDebug && cp app/build/outputs/apk/debug/app-debug.apk ../SmartPDFReader.apk"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.0.0",
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native-stack": "^7.0.0",
+    "@tanstack/react-query": "^5.0.0",
+    "react": "19.0.0",
+    "react-native": "0.78.0",
+    "react-native-document-picker": "^9.0.0",
+    "react-native-fs": "^2.20.0",
+    "react-native-gesture-handler": "^2.20.0",
+    "react-native-linear-gradient": "^2.8.0",
+    "react-native-mmkv": "^4.0.0",
+    "react-native-nitro-modules": "^0.22.0",
+    "react-native-pdf": "^6.7.0",
+    "react-native-print": "^0.11.0",
+    "react-native-reanimated": "^4.0.0",
+    "react-native-safe-area-context": "^5.0.0",
+    "react-native-screens": "^4.0.0",
+    "react-native-share": "^11.0.0",
+    "react-native-vision-camera": "^4.0.0",
+    "react-native-worklets": "^1.0.0",
+    "uuid": "^10.0.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@babel/preset-env": "^7.25.0",
+    "@react-native/babel-preset": "0.78.0",
+    "@react-native/metro-config": "0.78.0",
+    "@react-native/typescript-config": "0.78.0",
+    "@types/react": "^19.0.0",
+    "@types/uuid": "^10.0.0",
+    "babel-plugin-module-resolver": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
